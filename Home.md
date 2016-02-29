@@ -94,7 +94,7 @@ ${MemberCode}
 MemberCode
 </td>
 <td>
-CustomerCode	(123456-7 ....) can be found from security server config
+CustomerCode	(123456-7 ....) can be found from security server config that your using
 </td>
 </tr>
 <tr>
