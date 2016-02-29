@@ -114,22 +114,45 @@ Subsystemcode - service
 </tr>
 <tr>
 <td>
-${path}|path|End path of the servername (test-service-0.0.1/Endpoint)
+${path}
+</td>
+<td>path
+</td>
+<td>
+End path of the servername (test-service-0.0.1/Endpoint)
 </td>
 </tr>
 <tr>
 <td>
-${Instance}|Instance|X Road Instance
+${Instance}
+</td>
+<td>
+Instance
+</td>
+<td>
+X Road Instance
 </td>
 </tr>
 <tr>
 <td>
-${timer}|timer|timer
+${timer}
+</td>
+<td>
+timer
+</td>
+<td>
+timer
 </td>
 </tr>
 <tr>
 <td>
-${timeout}|timeout|Timeout value
+${timeout}
+</td>
+<td>
+timeout<td>
+</td>
+<td>
+Timeout value
 </td>
 </tr>
 <tr>
