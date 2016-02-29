@@ -17,15 +17,16 @@ Palveluvayla_mix_02_02_linux_Highrange.jmx
 Palveluvayla_mix_02_02_linux_Lowrange.jmx
 <br>
 <br>
-Testisuunnitelma_parametered_tuotanto_100_Users_24_02.jmx
-<br>
-<br>
 Testisuunnitelma_parametered_tuotanto_02_02.jmx
 <br>
 <br>
 Testplan_parametered_percents_18_02.jmx
 <br>
 <br>
+Testisuunnitelma_parametered_tuotanto_100_Users_24_02.jmx
+<br>
+<br>
+
 Parameter used on scripts. Update script according your environment
 <br>
 <table style="width:100%">
