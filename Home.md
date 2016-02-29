@@ -103,8 +103,14 @@ Subsystemcode_client
 </tr>
 <tr>
 <td>
-${Subsystemcode_service}|Subsystemcode_service|Subsystemcode - service
+${Subsystemcode_service}
+</td>
 <td>
+Subsystemcode_service
+</td>
+<td>
+Subsystemcode - service
+</td>
 </tr>
 <tr>
 <td>
