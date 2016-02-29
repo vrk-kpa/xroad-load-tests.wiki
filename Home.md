@@ -172,5 +172,5 @@ Loadosofia token used for uploading test results
 </tr>
 </table>
 <br>
-Test were run using test service https://github.com/petkivim/x-road-test-service. 
+Tests were run using test service https://github.com/petkivim/x-road-test-service. 
 <br>
