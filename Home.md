@@ -178,6 +178,8 @@ Loadosofia token used for uploading test results
 Tests were run using test service https://github.com/petkivim/x-road-test-service. 
 <br>
 <br>
+Sample request from test service - more details from this can be found from test service git page (link above) 
+<br> 
 ```xml
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:xrd="http://x-road.eu/xsd/xroad.xsd">
     <SOAP-ENV:Header>
