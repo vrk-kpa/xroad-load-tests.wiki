@@ -1,6 +1,6 @@
 Welcome to the xroad-load-tests wiki!# 
 
-XRoad load tests
+XRoad load tests for Palveluväylä
 
 Here are some details from scripts used for load testing Palveluväylä 
 <br>
