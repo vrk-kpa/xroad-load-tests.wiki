@@ -1,4 +1,4 @@
-Welcome to the xroad-load-tests wiki!# 
+<b>Welcome to the xroad-load-tests wiki!# 
 
 X Road load tests for Palveluväylä
 <br>
