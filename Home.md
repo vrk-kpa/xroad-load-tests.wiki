@@ -98,7 +98,8 @@ ${Subsystemcode_client}
 <td>
 Subsystemcode_client
 </td>
-<td>Subsystemcode - client
+<td>
+Subsystemcode - client
 </td>
 </tr>
 <tr>
@@ -116,6 +117,7 @@ Subsystemcode - service
 <td>
 ${path}
 </td>
+<td>
 <td>path
 </td>
 <td>
@@ -149,7 +151,8 @@ timer
 ${timeout}
 </td>
 <td>
-timeout<td>
+timeout
+<td>
 </td>
 <td>
 Timeout value
