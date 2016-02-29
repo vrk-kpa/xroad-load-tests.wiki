@@ -1,8 +1,11 @@
 Welcome to the xroad-load-tests wiki!# 
 
-XRoad load tests for Palveluväylä
+X Road load tests for Palveluväylä
 
 Here are some details from scripts used for load testing Palveluväylä 
+<br>
+
+Parameter used on scripts. Update script according your environment
 <br>
 <table style="width:100%">
 <tr>
