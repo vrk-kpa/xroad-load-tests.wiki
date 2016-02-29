@@ -5,7 +5,21 @@ X Road load tests for Palveluväylä
 <br>
 Here are some details from scripts used for load testing Palveluväylä 
 <br>
-
+Palveluvayla_mix_23_2_localhost.jmx
+<br>
+Palveluvayla_mix_02_02_linux_Mediumrange.jmx
+<br>
+Palveluvayla_mix_02_02_linux_Highrange.jmx
+<br>
+Palveluvayla_mix_02_02_linux_Lowrange.jmx
+<br>
+Testisuunnitelma_parametered_tuotanto_100_Users_24_02.jmx
+<br>
+Testisuunnitelma_parametered_tuotanto_02_02.jmx
+<br>
+Testplan_parametered_percents_18_02.jmx
+<br>
+<br>
 Parameter used on scripts. Update script according your environment
 <br>
 <table style="width:100%">
