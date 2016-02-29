@@ -64,7 +64,8 @@ How many treats will be run
 <td>
 ${MemberName}
 </td>
-<td>MemberName
+<td>
+MemberName
 </td>
 <td>
 Customer ID ()
@@ -77,7 +78,8 @@ ${MemberClass}
 <td>
 MemberClass
 </td>
-<td>CustomerClass (GOV, ORG etc..)
+<td>
+CustomerClass (GOV, ORG etc..)
 </td>
 </tr>
 <tr>
@@ -118,7 +120,7 @@ Subsystemcode - service
 ${path}
 </td>
 <td>
-<td>path
+path
 </td>
 <td>
 End path of the servername (test-service-0.0.1/Endpoint)
@@ -152,7 +154,6 @@ ${timeout}
 </td>
 <td>
 timeout
-<td>
 </td>
 <td>
 Timeout value
