@@ -2,23 +2,142 @@ Welcome to the xroad-load-tests wiki!#
 
 XRoad load tests
 
-Here are some details from scripts used for load testing Palveluvayla 
+Here are some details from scripts used for load testing Palveluväylä 
 <br>
+<table style="width:100%">
+<tr>
+<td>
+${host}
+</td> 
+<td>
+host
+</td>
+<td> 
+Host of web service (server name.xxx)
+</td>
+</tr>
+<tr>
+<td>
+${loopcount}
+</td>
+<td>
+loopcount
+</td>
+<td>
+How many times test is run
+</td>
+</tr>
+<tr>
+<td>
+${portno}
+</td>
+<td>
+portno
+</td>
+<td>
+Port of service (80, 8080 etc.)
+</td>
+</tr>
+<tr>
+<td>
+${rampup}
+</td>
+<td>
+rampup
+</td>
+<td>
+Ramp up users
+</td>
+</tr>
+<tr>
+<td>
+${threads}
+</td>
+<td>
+threads
+</td>
+<td>
+How many treats will be run
+</td>
+</tr>
+<tr>
+<td>
+${MemberName}
+</td>
+<td>MemberName
+</td>
+<td>
+Customer ID ()
+</td>
+</tr>
+<tr>
+<td>
+${MemberClass}
+</td>
+<td>
+MemberClass
+</td>
+<td>CustomerClass (GOV, ORG etc..)
+</td>
+</tr>
+<tr>
+<td>
+${MemberCode}
+</td>
+<td>
+MemberCode
+</td>
+<td>
+CustomerCode	(123456-7 ....) can be found from security server config
+</td>
+</tr>
+<tr>
+<td>
+${Subsystemcode_client}
+</td>
+<td>
+Subsystemcode_client
+</td>
+<td>Subsystemcode - client
+</td>
+</tr>
+<tr>
+<td>
+${Subsystemcode_service}|Subsystemcode_service|Subsystemcode - service
+<td>
+</tr>
+<tr>
+<td>
+${path}|path|End path of the servername (test-service-0.0.1/Endpoint)
+</td>
+</tr>
+<tr>
+<td>
+${Instance}|Instance|X Road Instance
+</td>
+</tr>
+<tr>
+<td>
+${timer}|timer|timer
+</td>
+</tr>
+<tr>
+<td>
+${timeout}|timeout|Timeout value
+</td>
+</tr>
+<tr>
+<td>
+${loadsoftoken}
+</td>
+<td>
+loadsoftoken
+</td>
+<td>
+Loadosofia token used for uploading test results
+</td>
+</tr>
+</table>
 <br>
-${host} | host | Host of web service (server name.xxx)<br>
-${loopcount}|loopcount|How many times test is run<br>
-${portno}|portno|Port of service (80, 8080 etc.)<br>
-${rampup}|rampup|Ramp up users<br>
-${threads}|threads|How many treats will be run<br>
-${MemberName}|MemberName|Customer ID ()<br>
-${MemberClass}|MemberClass|CustomerClass (GOV, ORG etc..)<br>
-${MemberCode}|MemberCode|CustomerCode	(123456-7 ....) can be found from security server config<br>
-${Subsystemcode_client}|Subsystemcode_client|Subsystemcode - client<br>
-${Subsystemcode_service}|Subsystemcode_service|Subsystemcode - service<br>
-${path}|path|End path of the servername (test-service-0.0.1/Endpoint)<br>
-${Instance}|Instance|X Road Instance<br>
-${timer}|timer|timer<br>
-${timeout}|timeout|Timeout value<br>
-${loadsoftoken}|loadsoftoken|Loadosofia token used for uploading test results<br>
+Test were run using test service https://github.com/petkivim/x-road-test-service. 
 <br>
-Test were run using testservice https://github.com/petkivim/x-road-test-service. <br>
