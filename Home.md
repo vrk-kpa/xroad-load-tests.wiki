@@ -7,24 +7,31 @@ Here are some details from scripts used for load testing Palveluväylä
 <br>
 Palveluvayla_mix_23_2_localhost.jmx
 <br>
-<br>
-Palveluvayla_mix_02_02_linux_Mediumrange.jmx
-<br>
+Script used for running test to test service without Palveluväylä
 <br>
 Palveluvayla_mix_02_02_linux_Highrange.jmx
 <br>
+Load test for defined hardware 
+<br>
+Palveluvayla_mix_02_02_linux_Mediumrange.jmx
+<br>
+Load test for defined hardware
 <br>
 Palveluvayla_mix_02_02_linux_Lowrange.jmx
 <br>
+Load test for defined hardware
 <br>
 Testisuunnitelma_parametered_tuotanto_02_02.jmx
 <br>
+Load test with testcases defined in test plan
 <br>
 Testplan_parametered_percents_18_02.jmx
 <br>
+Load test modified to run load together from defined testcases
 <br>
 Testisuunnitelma_parametered_tuotanto_100_Users_24_02.jmx
 <br>
+Another test where are used 100 users on every testcase
 <br>
 
 Parameter used on scripts. Update script according your environment
