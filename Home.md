@@ -3,7 +3,7 @@
 X Road load tests for Palveluväylä
 <br>
 <br>
-<b>Here are some details from scripts used for load testing Palveluväylä: 
+Here are some details from scripts used for load testing Palveluväylä: 
 <br>
 - Palveluvayla_mix_23_2_localhost.jmx
 <br>
