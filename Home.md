@@ -230,8 +230,8 @@ Sample request from test service - more details from this can be found from test
             <id:xRoadInstance>FI-DEV</id:xRoadInstance>		// ${Instance} (FI-DEV, FI-TEST etc.)
             <id:memberClass>GOV</id:memberClass>		// ${MemberClass} (GOV, ORG etc)
             <id:memberCode>0245437-2</id:memberCode>	        // ${MemberCode} ${MemberCode_2} might be needed
-            <id:subsystemCode>TestService</id:subsystemCode>	// ${Subsystemcode_service}
-<id:serviceCode>testService</id:serviceCode>										<id:serviceVersion>v1</id:serviceVersion>
+            <id:subsystemCode>TestService</id:subsystemCode>	// ${Subsystemcode_service}    <id:serviceCode>testService</id:serviceCode>			
+<id:serviceVersion>v1</id:serviceVersion>
         </xrd:service>
         <xrd:userId>test</xrd:userId>
         <xrd:id>ID11234</xrd:id>
